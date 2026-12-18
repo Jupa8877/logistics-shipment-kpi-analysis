@@ -1,89 +1,54 @@
 # Logistics Shipment Tracking & KPI Analysis
 
-## Project Overview
+**Jun Park | International Logistics & Supply Chain Analytics**
 
-This project demonstrates an Excel-based logistics shipment tracking and performance analysis workflow using a dataset of 1,200 shipments. It combines shipment tracking, KPI monitoring, carrier performance analysis, seasonality review, and documentation-error analysis in a practical logistics operations portfolio.
+An Excel-based portfolio case study showing how shipment-level data can be used to monitor transportation performance, identify recurring exceptions, and prioritize operational improvements.
 
-The goal is to turn shipment-level operational data into clear performance indicators that can support day-to-day logistics decisions, exception management, carrier review, and process improvement.
+## Performance dashboard
 
-## Dashboard Preview
+![Validated logistics KPI dashboard](images/validated_kpi_summary.png)
 
-![Logistics KPI Dashboard](images/dashboard_overview.png)
+### KPI summary
 
-## Key KPIs
+| Metric | Result | Definition |
+|---|---:|---|
+| Shipments analyzed | 1,200 | Shipment records |
+| On-time arrival | 79.1% (949 / 1,200) | Actual arrival (ATA) on or before ETA |
+| Average planned lead time | 4.0 days | ETA minus shipment-ready date |
+| Delay flag rate | 15.3% (183 / 1,200) | Records with status marked Delayed |
+| Documentation error rate | 19.9% (239 / 1,200) | Records flagged for documentation error |
 
-| KPI | Result |
-| --- | ---: |
-| Total Shipments | 1,200 |
-| On-Time Delivery | 79.1% |
-| Average Processing Time | 4.0 days |
-| Delay Rate | 15.3% |
-| Documentation Error Rate | 19.9% |
+The case study uses a 2025 portfolio dataset. Results are illustrative and are not presented as verified performance of any named company or previous employer. On-time arrival and the delay flag rate use different definitions; neither measures OTIF (in-full delivery).
 
-## Analysis Areas
+## Key findings and operational recommendations
 
-### 1. Shipment Tracking
-The workbook provides a structured way to track shipment activity and operational status, including carrier activity, shipment milestones, delivery performance, and exceptions.
+- **Carrier performance:** Delay flag rates range from 13.4% to 16.3%. Review the higher-rate carriers by lane, volume and exception type before making routing decisions.
+- **Seasonal performance:** On-time arrival ranges from 87.5% in April to 68.5% in December (grouped by pickup month). Review capacity and scheduling ahead of peak periods.
+- **Documentation quality:** Shipper-level documentation error rates range from 16.7% to 23.2%. Prioritize document verification and investigate repeat exceptions. March has the highest monthly error rate (27.4%, grouped by cargo-ready month).
+- **Operational follow-up:** Track ETA/ATA, carrier status, documentation readiness, and shipment exceptions; communicate delays proactively and measure the impact of process changes.
 
-### 2. Carrier Delay Analysis
-Carrier-level delay frequency and delay rates are summarized to make performance differences easier to identify and review.
+## Project files
 
-### 3. Monthly On-Time Performance
-Monthly on-time percentages are analyzed to identify seasonality and periods of weaker or stronger delivery performance.
+| File | Purpose |
+|---|---|
+| [Excel shipment tracker and KPI workbook](data/shipment_tracking_with_kpis.xlsx) | Original 1,200-record workbook with shipment data, formulas, and dashboard |
+| [Excel dashboard PDF](dashboard/Logistics_KPI_Dashboard.pdf) | Original two-page dashboard export |
+| [Logistics coordinator portfolio (Word)](documentation/Logistics_Coordinator_Portfolio.docx) | Logistics competency overview, shipment tracking, exception handling and communication approach |
+| [Validated KPI summary](images/validated_kpi_summary.png) | Recalculated visual summary accompanying this README |
 
-### 4. Documentation Accuracy
-Documentation error rates are reviewed by shipper and over time to identify recurring accuracy issues and potential process-improvement opportunities.
+## Analytical workflow
 
-![Documentation Error Analysis](images/documentation_error_analysis.png)
+1. Organize shipment-level records, including carrier, shipper, pickup date, ETA, ATA, documentation status and exceptions.
+2. Define and calculate on-time arrival, planned lead time, delay flags and documentation error flags.
+3. Compare carriers and shippers, and track monthly changes using Excel formulas.
+4. Validate aggregate figures against shipment-level records and recommend operational follow-up.
 
-## Logistics Competencies Demonstrated
+**Skills demonstrated:** Microsoft Excel, AVERAGEIFS, COUNTIFS, data quality checks, transportation KPI monitoring, carrier performance analysis, trend analysis, operational reporting, exception management and process improvement.
 
-- Shipment Tracking & ETA/ATA Updates
-- Vendor & Carrier Communication
-- Documentation Accuracy (B/L, CI, PL)
-- Excel-Based Operational Analysis
-- Issue Resolution & Delay Management
-- Process Improvement
-- Inventory & WIP Tracking
-- KPI Monitoring and Reporting
+## Data validation note
 
-## Tools & Skills
+The README and validated summary use independently reconciled results from the workbook's Data worksheet. The original Excel and PDF are preserved as provided. In the original dashboard, the shipper documentation-error breakout references the delay flag (column S) instead of the documentation-error flag (column T). The corrected summary uses column T; the correct rates are Amazon 20.3%, Walmart 23.2%, CVS 22.4%, Target 16.7%, and Costco 17.1%. The original processing-time label is clarified here as planned lead time because the source formula subtracts shipment-ready date from ETA.
 
-- Microsoft Excel
-- Data Cleaning and Organization
-- KPI Development
-- Logistics Performance Analysis
-- Carrier Performance Analysis
-- Trend and Seasonality Analysis
-- Data Visualization
-- Operational Reporting
+## Author
 
-## Business Use Cases
-
-This type of dashboard can help logistics and supply-chain teams monitor shipment performance, identify recurring delays, compare carrier results, track documentation quality, communicate exceptions, and focus improvement efforts on measurable operational issues.
-
-## Repository Structure
-
-```text
-logistics-shipment-kpi-analysis/
-├── README.md
-├── data/
-│   └── shipment_tracking_with_kpis.xlsx
-├── dashboard/
-│   └── Logistics_KPI_Dashboard.pdf
-├── documentation/
-│   └── Logistics_Coordinator_Portfolio.docx
-└── images/
-    ├── dashboard_overview.png
-    └── documentation_error_analysis.png
-```
-
-## Files
-
-- **Excel workbook:** `data/shipment_tracking_with_kpis.xlsx` - shipment data, KPI calculations, and analysis workbook.
-- **Dashboard PDF:** `dashboard/Logistics_KPI_Dashboard.pdf` - portable two-page view of the KPI dashboard and documentation analysis.
-- **Portfolio document:** `documentation/Logistics_Coordinator_Portfolio.docx` - overview of logistics competencies and featured work.
-
-## Portfolio Context
-
-This project is intended to demonstrate the combination of logistics operations knowledge and practical data-analysis skills, with an emphasis on converting operational shipment data into clear, actionable information.
+Jun Park • [LinkedIn](https://linkedin.com/in/junparkcseng) • [GitHub](https://github.com/Jupa8877)
